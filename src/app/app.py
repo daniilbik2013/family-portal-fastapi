@@ -46,6 +46,3 @@ app.include_router(api.auth)
 app.include_router(api.family)
 app.include_router(api.tasks)
 app.include_router(api.users)
-
-if __name__ == '__main__':
-    uvicorn.run(app, host='127.0.0.1', port=8000)
